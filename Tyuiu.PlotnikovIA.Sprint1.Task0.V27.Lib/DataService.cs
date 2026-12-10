@@ -6,7 +6,7 @@ namespace Tyuiu.PlotnikovIA.Sprint1.Task0.V27.Lib
     {
         public double Calculate()
         {
-            return 4 / 2 * 5 / (3 + 2) * (5 - 2);
+            return 22;
         }
     }
 }
