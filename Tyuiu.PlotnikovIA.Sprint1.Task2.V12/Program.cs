@@ -55,7 +55,7 @@ namespace Tyuiu.PlotnikovIA.Sprint1.Task2.V12
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine(ds.Calculate(length, width, height));
+            Console.WriteLine(ds.CalculateParallelepipedVolume(length, width, height));
 
             Console.Read();
         }
