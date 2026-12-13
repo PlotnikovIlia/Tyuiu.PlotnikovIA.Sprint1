@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint1.Task7.V5.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint1.Task7.V16.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint1.Task5.V5
+namespace Tyuiu.PlotnikovIA.Sprint1.Task7.V16
 {
     internal class Program
     {
@@ -14,27 +13,35 @@ namespace Tyuiu.PlotnikovIA.Sprint1.Task5.V5
             Console.WriteLine("* Спринт #1                                                               *");
             Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
             Console.WriteLine("* Задание #7                                                              *");
-            Console.WriteLine("* Вариант #5                                                              *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #16                                                             *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Написать программу, которая вычисляет математическое выражение по       *");
-            Console.WriteLine("* исходным значениям данных, вводимых пользователем.                      *");
+            Console.WriteLine("* Вычислить математическое выражение                                      *");
+            Console.WriteLine("* z = sin(sqrt(x^2)) + cos(x^2)/(3*x^3) - sin(sqrt(x^2-1))                *");
+            Console.WriteLine("* Ответ округлить до 3 знаков после запятой.                              *");
             Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine("Введите x");
-            var x_str = Console.ReadLine();
-
-            if (x_str is null)
+            Console.WriteLine("Введите x (|x| >= 1, x != 0):");
+            var xStr = Console.ReadLine();
+            if (xStr is null)
             {
-                Console.WriteLine("Введите нормально в следующий раз\n");
+                Console.WriteLine("Введите нормально в следующий раз");
                 return;
             }
-            x_str = x_str.Replace(".", ",");
-            var x = Convert.ToDouble(x_str);
+
+            xStr = xStr.Replace(".", ",");
+            var x = Convert.ToDouble(xStr);
+
+            if (Math.Abs(x) < 1 || x == 0)
+            {
+                Console.WriteLine("Недопустимое значение x: |x| должен быть >= 1 и x != 0.");
+                Console.Read();
+                return;
+            }
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");

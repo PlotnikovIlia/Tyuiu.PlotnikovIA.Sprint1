@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.PlotnikovIA.Sprint1.Task7.V5.Lib\Tyuiu.PlotnikovIA.Sprint1.Task7.V5.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.PlotnikovIA.Sprint1.Task7.V16.Lib\Tyuiu.PlotnikovIA.Sprint1.Task7.V16.Lib.csproj" />
   </ItemGroup>
 
   <ItemGroup>
