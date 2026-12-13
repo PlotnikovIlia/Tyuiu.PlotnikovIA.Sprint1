@@ -1,21 +1,27 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint1;
-using static System.Net.Mime.MediaTypeNames;
 
-namespace Tyuiu.PlotnikovIA.Sprint1.Task6.V1.Lib
+namespace Tyuiu.PlotnikovIA.Sprint1.Task6.V15.Lib
 {
-    public class DataService : ISprint1Task6V1
+    public class DataService : ISprint1Task6V15
     {
-        public string DeleteLastLetter(string value)
+        public bool CheckLettersCount(string value)
         {
-            string[] words = value.Split(' ');
-            var res = "";
-            foreach (var word in words) 
+            int letters = 0;
+            int punctuation = 0;
+
+            foreach (char ch in value)
             {
-                var w = word.Substring(0, word.Length - 1);
-                res += w + " ";
+                if (char.IsLetter(ch))
+                {
+                    letters++;
+                }
+                else if (char.IsPunctuation(ch))
+                {
+                    punctuation++;
+                }
             }
-            res = res.Substring(0, res.Length - 1);
-            return res;
+
+            return letters > punctuation;
         }
     }
 }
