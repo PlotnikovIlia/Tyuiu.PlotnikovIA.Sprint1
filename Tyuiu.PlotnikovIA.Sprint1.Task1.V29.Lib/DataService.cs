@@ -2,12 +2,11 @@
 
 namespace Tyuiu.PlotnikovIA.Sprint1.Task1.V29.Lib
 {
-    public class DataService : ISprint1Task1V19
+    public class DataService : ISprint1Task1V29
     {
-     
-        public double Calculate(double x, double y)
+        public double Calculate(double a, double b, double c)
         {
-            return (5 + (x * y / 3));
+            return a * b * c / (a + b + c);
         }
     }
 }
