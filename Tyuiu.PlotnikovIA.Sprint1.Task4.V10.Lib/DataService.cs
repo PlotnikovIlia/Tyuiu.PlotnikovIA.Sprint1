@@ -2,14 +2,14 @@
 
 namespace Tyuiu.PlotnikovIA.Sprint1.Task4.V10.Lib
 {
-    public class DataService : ISprint1Task4V8
+    public class DataService : ISprint1Task4V10
     {
-        public double Calculate(double x, double y)
+        public double Calculate(double a)
         {
-            var res = Math.Atan(x) / Math.Exp(y);
-            return Math.Round(res, 3);
-        }
+            double sin = Math.Sin(a);
+            double result = (1 + Math.Cos(a)) / (sin * sin);
 
-       
+            return Math.Round(result, 3);
+        }
     }
 }

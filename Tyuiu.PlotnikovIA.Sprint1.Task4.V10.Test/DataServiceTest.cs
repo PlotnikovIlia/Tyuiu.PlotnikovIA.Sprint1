@@ -1,5 +1,4 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint1.Task4.V10.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint1.Task4.V10.Lib;
 
 namespace Tyuiu.PlotnikovIA.Sprint1.Task4.V10.Test
 {
@@ -10,9 +9,11 @@ namespace Tyuiu.PlotnikovIA.Sprint1.Task4.V10.Test
         public void ValidExpression()
         {
             DataService ds = new DataService();
-            var res = ds.Calculate(4, 0.3);
 
-            Assert.AreEqual(0.982, res);
+            double a = Math.PI / 3;
+            var res = ds.Calculate(a);
+
+            Assert.AreEqual(2.0, res, 1e-10);
         }
     }
 }
