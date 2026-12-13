@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint1.Task5.V5.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint1.Task5.V1.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint1.Task5.V5.Test
+namespace Tyuiu.PlotnikovIA.Sprint1.Task5.V1.Test
 {
     [TestClass]
     public class DataServiceTest
@@ -10,9 +9,11 @@ namespace Tyuiu.PlotnikovIA.Sprint1.Task5.V5.Test
         public void ValidExpression()
         {
             DataService ds = new DataService();
-            var res = ds.Calculate(1.198);
 
-            Assert.AreEqual(1, res);
+            // Точки (0, 0) и (3, 4): расстояние = 5
+            var res = ds.DistanceBetweenDots(0, 0, 3, 4);
+
+            Assert.AreEqual(5, res);
         }
     }
 }
