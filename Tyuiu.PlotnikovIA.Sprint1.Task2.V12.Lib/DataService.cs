@@ -2,12 +2,11 @@
 
 namespace Tyuiu.PlotnikovIA.Sprint1.Task2.V12.Lib
 {
-    public class DataService : ISprint1Task2V15
+    public class DataService : ISprint1Task2V12
     {
-
-        public int CalculatePerimetr(int a, int b)
+        public int Calculate(int length, int width, int height)
         {
-            return 2 * (a + b);
+            return length * width * height;
         }
     }
 }

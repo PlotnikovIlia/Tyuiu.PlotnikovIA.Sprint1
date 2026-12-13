@@ -13,40 +13,49 @@ namespace Tyuiu.PlotnikovIA.Sprint1.Task2.V12
             Console.WriteLine("* Спринт #1                                                               *");
             Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
             Console.WriteLine("* Задание #2                                                              *");
-            Console.WriteLine("* Вариант #8                                                              *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #12                                                             *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Написать программу, которая запрашивает у пользователя исходные данные, *");
-            Console.WriteLine("* выполняет указанные расчёты и печатает результат на экране.             *");
+            Console.WriteLine("* Известны длины стороны параллелепипеда.                                 *");
+            Console.WriteLine("* Вычислить объем параллелепипеда.                                        *");
             Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine("Введите x");
-            var x_str = Console.ReadLine();
-            if (x_str is null)
+            Console.WriteLine("Введите длину параллелепипеда:");
+            var lengthStr = Console.ReadLine();
+            if (lengthStr is null)
             {
-                Console.WriteLine("Введите нормально в следующий раз\n");
+                Console.WriteLine("Введите нормально в следующий раз");
                 return;
             }
-            var x = Convert.ToInt32(x_str);
+            var length = Convert.ToInt32(lengthStr);
 
-            Console.WriteLine("Введите y");
-            var y_str = Console.ReadLine();
-            if (y_str is null)
+            Console.WriteLine("Введите ширину параллелепипеда:");
+            var widthStr = Console.ReadLine();
+            if (widthStr is null)
             {
-                Console.WriteLine("Введите нормально в следующий раз\n");
+                Console.WriteLine("Введите нормально в следующий раз");
                 return;
             }
-            var y = Convert.ToInt32(y_str);
+            var width = Convert.ToInt32(widthStr);
+
+            Console.WriteLine("Введите высоту параллелепипеда:");
+            var heightStr = Console.ReadLine();
+            if (heightStr is null)
+            {
+                Console.WriteLine("Введите нормально в следующий раз");
+                return;
+            }
+            var height = Convert.ToInt32(heightStr);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine(ds.CalculatePerimetr(x, y));
+            Console.WriteLine(ds.Calculate(length, width, height));
 
             Console.Read();
         }
