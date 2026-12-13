@@ -10,7 +10,7 @@ namespace Tyuiu.PlotnikovIA.Sprint1.Task2.V12.Test
         {
             DataService ds = new DataService();
 
-            var res = ds.Calculate(2, 3, 4);
+            var res = ds.CalculateParallelepipedVolume(2, 3, 4);
 
             Assert.AreEqual(24, res);
         }
